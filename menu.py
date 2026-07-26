@@ -1,3 +1,5 @@
+from decifra import *
+
 while True:
 
     print("""

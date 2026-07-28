@@ -24,12 +24,15 @@ uma palavra que contém 5 letras.
         escolha = input("Qual a sua tentativa? ").lower()
 
         if len(escolha) == 5:
-            print('Essa palavara tem 5 letras!')
             tentativa += 1
             
         else:
             print('Palavra invalida!')
             continue
+
+        if escolha == palavra:
+            print("Parabéns! Você ganhou o jogo!")
+            break
 
         for i in range(5):
 
@@ -44,8 +47,3 @@ uma palavra que contém 5 letras.
 
             else:
                 print("Essa letra não existe na palavra!")
-
-
-        if escolha == palavra:
-            print("Parabéns! Você ganhou o jogo!")
-            break

@@ -1,6 +1,14 @@
+import random
+
 def novo_jogo():
 
-    palavra = "teste"
+    lista_palavras = [
+        "navio" , "livro" , "termo" , "jogos" , "teste" ,
+        "letra" , "print" , "festa" , "porta" , "tigre"
+    ]
+
+    palavra = random.shuffle(lista_palavras)
+    palavra = lista_palavras[0]
 
     print("""
 ═══════════════════════════════════════

@@ -1,0 +1,23 @@
+body {
+    background: linear-gradient(
+        135deg,
+        #090014,
+        #1b0633,
+        #4b176d,
+        #7b2cbf
+    );
+}
+
+h1 { 
+    color: white;
+    font-size: 40px;
+}
+
+p {
+    color: white;
+    font-size: 30px;
+}
+
+.container {
+    flex-direction: center;
+}
